@@ -1,6 +1,6 @@
 cask "phila-clear" do
-  version "1.1"
-  sha256 "cf5803e052c0e344695c182e911e0250f243a9219de0392247dd393675a45226"
+  version "1.2"
+  sha256 "8d60d23e29d5d02a4834e6d49a44bec3175627f561601b06fc97cdbfc4e899a2"
 
   url "https://clear.phila.in.th/downloads/PhilaClear-#{version}.dmg"
   name "Phila Clear"
